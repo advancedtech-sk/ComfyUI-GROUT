@@ -108,4 +108,4 @@ MIT License
 
 ## Author
 
-Radoslav Lovecky, Institute of Advanced Technologies, Slovakia
+Radoslav Lovecky, Arperon s.r.o, Institute of Advanced Technologies, Slovakia
